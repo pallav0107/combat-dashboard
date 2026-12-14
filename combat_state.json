@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-10T20:00:26.054936+00:00",
+  "updated": "2026-12-14T20:00:23.713527+00:00",
   "mode": "LIVE-PAPER",
-  "equity": 5725.89,
-  "cash": -2887.9,
-  "invested": 8613.79,
-  "day_pl": -9976.736605317219,
-  "notional": 5726.2,
+  "equity": 4960.87,
+  "cash": -2214.47,
+  "invested": 7175.34,
+  "day_pl": -11420.12142257682,
+  "notional": 4959.11,
   "regime_label": "RISK-OFF",
   "regime_note": "Elevated stress \u2014 defensive posture.",
   "regime_color": "#f85149",
-  "vix": 25.6,
+  "vix": 23.5,
   "market_open": true,
-  "next_open": "2026-12-11T09:30:00-05:00",
+  "next_open": "2026-12-15T09:30:00-05:00",
   "posture": {
     "Core \u00b7 Growth": 0.5,
     "Satellite \u00b7 Fighters": 0.1,
@@ -20,34 +20,34 @@
   },
   "positions": [
     {
-      "class": "Other",
-      "value": 3206,
-      "count": 44,
-      "pl_pct": 157.9
+      "class": "Equity index",
+      "value": 2484,
+      "count": 1,
+      "pl_pct": -4.5
     },
     {
-      "class": "Equity index",
-      "value": 2866,
-      "count": 1,
-      "pl_pct": -4.1
+      "class": "Other",
+      "value": 2456,
+      "count": 44,
+      "pl_pct": 78.9
     },
     {
       "class": "Bonds & credit",
-      "value": 1388,
+      "value": 1216,
       "count": 2,
-      "pl_pct": -0.0
+      "pl_pct": 0.5
     },
     {
       "class": "Commodities",
-      "value": 1005,
+      "value": 871,
       "count": 1,
-      "pl_pct": -8.1
+      "pl_pct": -8.9
     },
     {
       "class": "FX",
       "value": 148,
       "count": 1,
-      "pl_pct": 2.1
+      "pl_pct": 2.3
     },
     {
       "class": "Sectors",
@@ -59,68 +59,68 @@
   "holdings": [
     {
       "symbol": "SPY",
-      "value": 2866,
-      "pl_pct": -4.1,
+      "value": 2484,
+      "pl_pct": -4.5,
       "class": "Equity index"
     },
     {
       "symbol": "IEF",
-      "value": 1288,
-      "pl_pct": 0.0,
+      "value": 1116,
+      "pl_pct": 0.6,
       "class": "Bonds & credit"
     },
     {
       "symbol": "GLD",
-      "value": 1005,
-      "pl_pct": -8.1,
+      "value": 871,
+      "pl_pct": -8.9,
       "class": "Commodities"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 855,
-      "pl_pct": 388.6,
+      "value": 630,
+      "pl_pct": 260.0,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 660,
-      "pl_pct": 175.0,
+      "value": 440,
+      "pl_pct": 83.3,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 580,
-      "pl_pct": 141.7,
+      "value": 414,
+      "pl_pct": 72.5,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 341,
-      "pl_pct": 63.2,
+      "value": 242,
+      "pl_pct": 15.8,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 264,
-      "pl_pct": -75.6,
+      "value": 176,
+      "pl_pct": -83.7,
+      "class": "Options"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 160,
+      "pl_pct": -11.1,
       "class": "Options"
     },
     {
       "symbol": "UUP",
       "value": 148,
-      "pl_pct": 2.1,
+      "pl_pct": 2.3,
       "class": "FX"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 144,
-      "pl_pct": -44.2,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 144,
-      "pl_pct": -20.0,
+      "value": 120,
+      "pl_pct": -33.3,
       "class": "Options"
     },
     {
@@ -131,20 +131,32 @@
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 60,
-      "pl_pct": -66.7,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 54,
-      "pl_pct": -63.3,
+      "value": 96,
+      "pl_pct": -62.8,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
       "value": 35,
       "pl_pct": -85.7,
+      "class": "Options"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 25,
+      "pl_pct": -90.0,
+      "class": "Options"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 25,
+      "pl_pct": -89.4,
+      "class": "Options"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 24,
+      "pl_pct": -83.7,
       "class": "Options"
     },
     {
@@ -161,57 +173,45 @@
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 8,
-      "pl_pct": -42.9,
+      "value": 18,
+      "pl_pct": 0.0,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
-      "value": 5,
-      "pl_pct": -54.5,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 5,
-      "pl_pct": -97.9,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 4,
-      "pl_pct": -94.4,
+      "value": 6,
+      "pl_pct": -91.7,
       "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
       "value": 3,
+      "pl_pct": -72.7,
+      "class": "Options"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 2,
       "pl_pct": -85.7,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 2,
-      "pl_pct": -93.3,
-      "class": "Options"
-    },
-    {
-      "symbol": "Options \u00b7 protected",
-      "value": 2,
-      "pl_pct": -87.5,
       "class": "Options"
     },
     {
       "symbol": "XLB",
       "value": 0,
-      "pl_pct": -3.2,
+      "pl_pct": -4.3,
       "class": "Sectors"
     },
     {
       "symbol": "XLY",
       "value": 0,
-      "pl_pct": -5.1,
+      "pl_pct": -3.7,
       "class": "Sectors"
+    },
+    {
+      "symbol": "Options \u00b7 protected",
+      "value": 0,
+      "pl_pct": -100.0,
+      "class": "Options"
     },
     {
       "symbol": "Options \u00b7 protected",
